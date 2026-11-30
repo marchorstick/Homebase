@@ -1,0 +1,12 @@
+# The app lives in the "homebase" folder: a static PWA (plain HTML/JS, no
+# framework, no package manager, no build step) plus two Netlify Functions.
+[build]
+  base = "homebase"
+  # Paths below are relative to the base directory.
+  publish = "."
+  functions = "netlify/functions"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
